@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Digital Doorbell</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🚪 Welcome</h1>
+
+    <!-- RING BELL -->
+    <form method="POST">
+      <input type="hidden" name="action" value="ring">
+      <button type="submit">🔔 Ring Bell</button>
+    </form>
+
+    <!-- DELIVERY -->
+    <form method="POST">
+      <input type="hidden" name="action" value="delivery">
+      <button type="submit">📦 Delivery</button>
+    </form>
+
+    <!-- NOTE -->
+    <form method="POST">
+      <textarea name="note" placeholder="Leave a note..."></textarea>
+      <input type="hidden" name="action" value="note">
+      <button type="submit">✍️ Send Note</button>
+    </form>
+
+  </div>
+</body>
+</html>
